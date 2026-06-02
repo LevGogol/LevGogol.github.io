@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Имя педагога",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Преподаёт с lorem ipsum года.",
+    "image": "/placeholder.svg",
+    "technologies": ["Бальные танцы", "Хип-хоп", "Контемпорари"]
+  },
+  {
+    "title": "Имя педагога",
+    "description": "Sed posuere consectetur est at lobortis. Donec ullamcorper nulla non metus auctor fringilla. <a href=\"#\" target=\"_blank\" rel=\"noopener\">Подробнее</a>.",
+    "image": "/placeholder.svg",
+    "technologies": ["Латина", "Сальса", "Бачата"]
+  }
+]

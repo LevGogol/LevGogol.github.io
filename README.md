@@ -1,6 +1,6 @@
-# [LevGogol.github.io](https://levgogol.github.io)
+# Школа танцев
 
-Personal portfolio website showcasing playable ads and development tools.
+Сайт школы танцев: главная страница, информация о педагогах и контакты с местом на карте.
 
 Built with Vue 3 + TypeScript + Vite.
 

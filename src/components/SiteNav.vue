@@ -1,16 +1,25 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import PlayableAdsList from './PlayableAdsList.vue';
-import ToolsList from './ToolsList.vue';
+import HomePage from './pages/HomePage.vue';
+import TeacherPage from './pages/TeacherPage.vue';
+import ContactsPage from './pages/ContactsPage.vue';
 
-const activeTab = ref('tools');
+type TabId = 'home' | 'teacher' | 'contacts';
 
-const tabs = [
-  { id: 'tools', label: 'Tools' },
-  { id: 'playables', label: 'Playable Ads' },
+interface ITab {
+  id: TabId;
+  label: string;
+}
+
+const activeTab = ref<TabId>('home');
+
+const tabs: ITab[] = [
+  { id: 'home', label: 'Главная' },
+  { id: 'teacher', label: 'Педагог' },
+  { id: 'contacts', label: 'Контакты' },
 ];
 
-function setActiveTab(tabId: string): void {
+function setActiveTab(tabId: TabId): void {
   activeTab.value = tabId;
 }
 </script>
@@ -29,12 +38,16 @@ function setActiveTab(tabId: string): void {
     </nav>
 
     <div class="tab-content">
-      <div v-if="activeTab === 'tools'" class="tab-panel">
-        <ToolsList />
+      <div v-if="activeTab === 'home'" class="tab-panel">
+        <HomePage />
       </div>
 
-      <div v-if="activeTab === 'playables'" class="tab-panel">
-        <PlayableAdsList />
+      <div v-if="activeTab === 'teacher'" class="tab-panel">
+        <TeacherPage />
+      </div>
+
+      <div v-if="activeTab === 'contacts'" class="tab-panel">
+        <ContactsPage />
       </div>
     </div>
   </div>

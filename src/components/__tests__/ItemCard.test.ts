@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { mount } from '@vue/test-utils';
-import ItemCard from '../Projects/ItemCard.vue';
+import ItemCard from '../ItemCard.vue';
 
 describe('ItemCard', () => {
   const mockProps = {
@@ -100,6 +100,20 @@ describe('ItemCard', () => {
 
     const tagsContainer = wrapper.find('.tags');
     expect(tagsContainer.exists()).toBe(false);
+  });
+
+  it('renders image when provided', () => {
+    const wrapper = mount(ItemCard, {
+      props: {
+        ...mockProps,
+        image: '/placeholder.svg',
+      },
+    });
+
+    const img = wrapper.find('.item-image img');
+    expect(img.exists()).toBe(true);
+    expect(img.attributes('src')).toBe('/placeholder.svg');
+    expect(img.attributes('alt')).toBe('Test Title');
   });
 
   it('renders HTML in description', () => {

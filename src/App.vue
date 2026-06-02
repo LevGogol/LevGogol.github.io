@@ -1,16 +1,10 @@
 <script setup lang="ts">
-import ProjectInfo from './components/Projects/ProjectInfo.vue';
-import SiteAvatar from './components/Avatar.vue';
-import SocialLinks from './components/SocialLinks.vue';
-import GreetingSection from './components/GreetingSection.vue';
+import SiteNav from './components/SiteNav.vue';
 </script>
 
 <template>
   <main class="container">
-    <SiteAvatar src="/levgogol.webp" />
-    <SocialLinks class="social" />
-    <GreetingSection />
-    <ProjectInfo />
+    <SiteNav />
   </main>
 </template>
 
