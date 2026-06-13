@@ -14,7 +14,10 @@ const teachers: ITeacher[] = teachersData;
 
 <template>
   <section class="teachers" aria-labelledby="teachers-heading">
-    <h2 id="teachers-heading">Педагоги</h2>
+    <header class="section-head">
+      <h2 id="teachers-heading">Педагоги</h2>
+      <p class="section-sub">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </header>
     <ul class="teachers-list">
       <ItemCard
         v-for="(teacher, index) in teachers"
@@ -29,8 +32,18 @@ const teachers: ITeacher[] = teachersData;
 </template>
 
 <style scoped>
+.section-head {
+  margin-bottom: 1.5rem;
+}
+
 h2 {
-  margin: 0 0 1.25rem;
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.section-sub {
+  margin: 0.35rem 0 0;
+  color: var(--color-muted);
 }
 
 .teachers-list {

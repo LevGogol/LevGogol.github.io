@@ -56,50 +56,63 @@ function setActiveTab(tabId: TabId): void {
 <style scoped>
 .tabs-container {
   width: 100%;
+  text-align: center;
 }
 
 .tabs-nav {
-  display: flex;
-  gap: 0;
-  margin-bottom: 2rem;
-  border-bottom: 2px solid #e5e5e5;
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0 0 2rem;
+  padding: 0.35rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(6px);
 }
 
 .tab-button {
   background: none;
   border: none;
-  padding: 1rem 1.5rem;
-  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
   cursor: pointer;
-  color: #666;
-  border-bottom: 2px solid transparent;
-  transition: all 0.2s ease;
-  font-weight: 500;
+  color: var(--color-muted);
+  border-radius: 999px;
+  transition:
+    color 0.2s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+  font-weight: 600;
 }
 
 .tab-button:hover {
-  color: #333;
-  background-color: #f8f9fa;
+  color: var(--color-purple);
 }
 
 .tab-button.active {
-  color: #333;
-  border-bottom-color: #007acc;
-  background-color: #fff;
+  color: #fff;
+  background: var(--gradient-brand);
+  box-shadow: var(--shadow-brand);
 }
 
 .tab-content {
   min-height: 200px;
+  text-align: left;
 }
 
 @media (max-width: 560px) {
-  .tab-button {
-    padding: 0.8rem 1rem;
-    font-size: 0.9rem;
+  .tabs-nav {
+    display: flex;
+    width: 100%;
+    margin-bottom: 1.5rem;
   }
 
-  .tabs-nav {
-    margin-bottom: 1.5rem;
+  .tab-button {
+    flex: 1;
+    padding: 0.6rem 0.5rem;
+    font-size: 0.9rem;
   }
 }
 </style>
