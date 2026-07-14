@@ -11,7 +11,7 @@ const links = [
     icon: 'mdi:linkedin',
   },
   {
-    href: 'https://t.me/LevGogol',
+    href: 'https://telegram.me/levgogol',
     icon: 'mdi:telegram',
   },
   {

@@ -18,7 +18,7 @@ describe('SocialLinks', () => {
     expect(links.length).toBeGreaterThanOrEqual(4);
     expect(links[0]?.attributes('href')).toBe('https://github.com/LevGogol');
     expect(links[1]?.attributes('href')).toBe('https://www.linkedin.com/in/levgogol/');
-    expect(links[2]?.attributes('href')).toBe('https://t.me/LevGogol');
+    expect(links[2]?.attributes('href')).toBe('https://telegram.me/levgogol');
     expect(links[3]?.attributes('href')).toBe('mailto:levgogol@gmail.com');
   });
 
