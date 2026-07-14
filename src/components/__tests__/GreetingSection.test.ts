@@ -25,11 +25,11 @@ describe('GreetingSection', () => {
 
     const paragraphs = wrapper.findAll('p');
     const descriptionParagraph = paragraphs.find(p =>
-      p.text().includes('Below are my most interesting projects')
+      p.text().includes('Here are some of my most interesting projects')
     );
 
     expect(descriptionParagraph).toBeDefined();
-    expect(descriptionParagraph?.text()).toBe('Below are my most interesting projects');
+    expect(descriptionParagraph?.text()).toBe('Here are some of my most interesting projects:');
   });
 
   it('has correct CSS classes applied', () => {
